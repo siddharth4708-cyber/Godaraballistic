@@ -4,3 +4,5 @@ scipy
 plotly
 scikit-learn
 pandas
+folium
+streamlit-folium
